@@ -1,1 +1,1 @@
-Welcome to the python wiki!
+记录学习python的过程。
